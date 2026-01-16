@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+<title>ZERO STORE</title>
+</head>
+<body >
+
+  <!-- Navbar -->
+ <mani class=" grid p-5">
+       <header class=" grid items-center grid-cols-1 space-y-4 md:grid-cols-4">
+            <!-- logo -->
+           <p class=" text-xl font-bold text-gray-600">
+             ZERO STORE
+           </p>
+            <!-- search -->
+           <div class=" relative col-span-2 border border-indingo-600 rounded-md p-2 max-w-x2 ">
+            <input  class=" focus:outline-none w-full " 
+            type="text"
+             placeholder=" search for Product "           
+             />
+            <button class=" absolute right-2 top-2 " >
+            <i class=" fa-solid fa-magnifying-glass ">
+            </i>
+            </button>
+            </div> 
+            <!-- nav -->
+            <nav class=" flex justify-between capitalize">
+                <a href="#home" class="text-md hover:text-indigo-600">home</a>
+                <a href="#products" class="text-md hover:text-indigo-600">Shop</a>
+                <a href="#about" class="text-md hover:text-indigo-600" >about</a>
+                <a href="#contact" class="text-md hover:text-indigo-600">contact</a>
+
+                <a href="#" class="text-lg relative">
+                <i class="fa-solid fa-cart-shopping"></i>
+                 <!-- card -->
+                <span class="absolute -top-4 w-4 text-center h-6 -right-1 bg-red-400 rounded-xl">
+                  2
+                </span>
+                </a>
+            </nav>
+        </header>
+    </mani>
+    <script src="https://kit.fontawesome.com/11e53a2093.js" ></script>
+
+  <!-- Home Section -->
+  <section id="home" class="pt-24  ">
+    <div class="container mx-auto text-center py-20">
+      <h2 class="text-4xl font-bold mb-4">يا مرحبا بك في متجري المتواضع </h2>
+      <p class="mb-6">افضل الهواتف مع السعر المناسب</p>
+      <a href="#products" class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold">
+       Start Shopping Now
+      </a>
+      
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="products" class="container mx-auto py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">الهواتف</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <!-- Product Card -->
+      <div class="bg-white p-4 rounded-lg shadow ">
+        <img src="16.jpg" class="rounded mb-4 " >
+        <h3 class="font-bold text-lg">16 </h3>
+        <p class="text-gray-600">البطاريه100 الذكره 512</p>
+          <div class="flex items-center justify-between " >
+        <h1 class="text-4xl text-blue-600 " >$3500</h1>
+        <button class="mt-3 w-40 bg-blue-600 text-white py-2 rounded">
+           شراء
+        </button>
+        </div>
+      </div>
+      
+
+      <div class="bg-white p-4 rounded-lg shadow">
+        <img src="15.jpg" class="rounded mb-4" alt="">
+        <h3 class="font-bold text-lg">15</h3>
+        <p class="text-gray-600"> البطاريه100 الذكره128 </p>
+          <div class="flex items-center justify-between " >
+        <h1 class="text-4xl text-blue-600 " >$2100</h1>
+        <button class="mt-3 w-40 bg-blue-600 text-white py-2 rounded">
+           شراء
+        </button>
+        </div>
+      </div>
+
+      <div class="bg-white p-4 rounded-lg shadow">
+        <img src="13 pro max.jpg" class="rounded mb-4" alt="">
+        <h3 class="font-bold text-lg">13 pro max </h3>
+        <p class="text-gray-600"> البطاريه99 الذكره256 </p>
+         <div class="flex items-center justify-between " >
+        <h1 class="text-4xl text-blue-600 " >$1900</h1>
+        <button class="mt-3 w-40 bg-blue-600 text-white py-2 rounded">
+           شراء
+        </button>
+        </div>
+      </div>
+       <div class="bg-white p-4 rounded-lg shadow">
+        <img src="11 pro max.jpg" class="rounded mb-4" alt="">
+        <h3 class="font-bold text-lg">11 pro max</h3>
+        <p class="text-gray-600"> البطاريه90 الذكره256</p>
+         <div class="flex items-center justify-between " >
+        <h1 class="text-4xl text-blue-600 " >$1000</h1>
+        <button class="mt-3 w-40 bg-blue-600 text-white py-2 rounded">
+          شراء
+        </button>
+        </div>
+      </div>
+       <div class="bg-white p-4 rounded-lg shadow">
+        <img src="Samsung  S25Ultra.jpg" class="rounded mb-4" alt="">
+        <h3 class="font-bold text-lg"> Samsung  S25Ultra</h3>
+        <p class="text-gray-600">  الذكره512</p>
+        <div class="flex items-center justify-between " >
+        <h1 class="text-4xl text-blue-600 " >$3200</h1>
+        <button class="mt-3 w-40 bg-blue-600 text-white py-2 rounded">
+            شراء
+        </button>
+        </div>
+      </div>
+
+    </div>  
+  </section>
+
+  <!-- About  -->
+  <section id="about" class="bg-white py-16">
+    <div class="container mx-auto text-center max-w-2xl">
+      <h2 class="text-3xl font-bold mb-4">من نحن</h2>
+      <p class="text-gray-600">
+        نحن متجر إلكتروني نوفر أفضل الهواتف بجودة عالية وأسعار مناسبة،
+        ونسعى دائماً لإرضاء عملائنا.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1  text-center p-8 sm:grid-cols-3 ">
+      <div class=" bg-gray-100 m-4 rounded-lg">
+        <h1 class="text-2xl font-semibold p-2">Quality</h1>
+        <p>Carefully selected products you can trust</p>
+      </div>
+      <div  class="  bg-gray-100 m-4 rounded-lg">
+        <h1 class="text-2xl font-semibold p-2">Fast Delivery</h1>
+        <p>Quick and reliable shipping to your door.</p>
+      </div>
+      <div  class="  bg-gray-100 m-4 rounded-lg">
+        <h1 class="text-2xl font-semibold p-2">Secure Payment</h1>
+        <p>Your payment information is always protected</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact  -->
+  <section id="contact" class=" container mx-auto py-16">
+    <h2 class="text-3xl font-bold text-center mb-8">تواصل معنا</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2">
+    <div class=" mx-auto  p-6  ">
+      <h1 class="text-2xl font-bold  ">Contact</h1>
+      <p class="p-2" >Email:yousif09686@gmail.com</p>
+      <p class="p-2">Phone:+249 908 90 3998</p>
+      <p class="p-2">Location:Sudan</p>
+    </div>
+    <form class="max-w-lg mx-auto bg-white p-6 rounded-lg shadow">
+      <input type="text" placeholder="الاسم"
+        class="w-full mb-4 p-2 border rounded">
+      <input type="email" placeholder="البريد الإلكتروني"
+        class="w-full mb-4 p-2 border rounded">
+      <textarea placeholder="رسالتك"
+        class="w-full mb-4 p-2 border rounded"></textarea>
+      <button class="w-full bg-blue-600 text-white py-2 rounded">
+        إرسال
+      </button>
+    </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class=" flex justify-between items-center text-center p-4">
+    <!-- ZERO STORE -->
+     <div>
+      <p class=" text-3xl font-bold text-gray-600"> ZERO STORE</p>
+      <p class="mb-6">افضل الهواتف مع السعر المناسب</p>
+     </div>
+   <!-- Quick Link -->
+     <div class="">
+     <h1 class="text-2xl font-bold " >Quick Link</h1>
+      <ul class="">
+        <li><a href="#home" class="hover:text-blue-600">home</a></li>
+        <li><a href="#products" class="hover:text-blue-600">Shop</a></li>
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">contact</a></li>
+      </ul>
+    </div>
+    <!-- Support -->
+    <div>
+      <h1 class="text-2xl font-bold">Support</h1>
+      <p>Help Center</p>
+      <p>Returns</p>
+      <p>Priacy Policy</p>
+      <p>Tems of Policy</p>
+    </div>
+    <!-- Contact -->
+    <div> 
+      <h1 class="text-2xl font-bold">Contact</h1>
+      <p>yousif09686@gmail.com</p>
+      <p>+249908903998</p>
+      <p>Sudan</p>
+    </div>
+  </footer>
+
+</body>
+</html>
